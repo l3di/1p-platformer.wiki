@@ -6,12 +6,17 @@ La condition est composé:
 - suivi, entre parenthèses, de la condition qui doit avoir comme réponse un booléen **true/false**.
 - suivi du code impacté par la condition.
    - en règle général, ce code est entouré d'accolades (ce qui est obligatoire si vous avez plusieurs lignes de code<br>
-`if(speed.x > 0)`<br>
-`{`<br>
-`   facingRight = true;`<br>
-`}`<br>
+```csharp
+if(speed.x > 0)
+{
+   facingRight = true;
+}
+```
    - si le code impacté est un ligne unique, vous pouvez éventuellement omettre les accolades. Dans ce cas la condition se porte jusqu'au premier point-virgule rencontré.<br>
-`if(speed.x > 0) facingRight = true;`<br>
+```csharp
+if(speed.x > 0)
+   facingRight = true;
+```
 
 ## Opérateurs
 ### NOT
@@ -22,9 +27,11 @@ Si `FacingRight` était `true`, cela résulte en un `false` qui sera sauvegardé
 ### COMPARATEURS
 - "égale"
 Vous pouvez comparer deux valeurs, effectuer un "est égale", avec 2 signes = qui se suivent "==".<br>
-`if(horizontalInput == 0)`<br>
-`{`<br>
-`}`
+```csharp
+if(horizontalInput == 0)
+{
+}
+```
 
 _Attention, si vous vous trompez et utiliser que un signe égale, cela ne génèrera pas d'erreur._
 _En effet `horizontalInput = 0` est une attribution qui génère un retour `true`!<br>_
@@ -32,18 +39,24 @@ _Vous attribuerai donc la valeur 0 à horizontalInput et exécuterai le code li�
 
 - "pas égale/différent de"
 Vous pouvez comparer deux valeurs, effectuer un "n'est pas égale", en précédent un égale d'un point d'exclamation.<br>
-`if(horizontalInput != 0)`<br>
-`{`<br>
-`}`<br>
+```csharp
+if(horizontalInput != 0)
+{
+}
+```
 La on exécutera le code entre parenthèses si notre `horizontalInput` **n'est pas** 0.
 
 - "plus petit" et "plus grand"<br>
-`if(horizontalInput > 0)`<br>
-`{`<br>
-`}`<br>
-`if(horizontalInput < 0)`<br>
-`{`<br>
-`}`
+```csharp
+if(horizontalInput > 0)
+{
+}
+```
+```csharp
+if(horizontalInput < 0)
+{
+}
+```
 # Concepts de Unity
 ## Classes
 ###  **SpriteRenderer**
