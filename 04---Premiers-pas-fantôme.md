@@ -13,20 +13,30 @@ On peut différentier les variables qu'on utilise entre les variables moteur (cr
 
 - **crée par nous:** aucune limitation, ex `Vector2 speed`<br>
    - qu'un composant: **OK**<br>
-`speed.x = 0f;`<br>
-`speed.y = 1f;`<br>
+   ```csharp
+   speed.x = 0f;
+   speed.y = 1f;
+   ```
    - totalité: **OK**<br>
-`speed = rb.velocity;`<br>
+   ```csharp
+   speed = rb.velocity;
+   ```
 - **variable moteur:** on ne peut pas que changé un élément de la variable, il faut toujours l'attribuer dans son entièreté.<br>
    - qu'un composant: **PAS POSSIBLE**<br>
-`rb.velocity.x = 0f;`<br>
+   ```csharp
+   rb.velocity.x = 0f;
+   ```
    - totalité: **OK**<br>
-`rb.velocity = speed;`<br>
+   ```csharp
+   rb.velocity = speed;
+   ```
 
    - Si on veut ne changer qu'un composant, il faut sauvegarder la variable moteur dans une variable qu'on crée, modifier la valeur voulue et réattribuer la variable.<br>
-`speed = rb.velocity;`<br>
-`speed.x = 0f;`<br>
-`rb.velocity = speed;`<br>
+   ```csharp
+   speed = rb.velocity;
+   speed.x = 0f;
+   rb.velocity = speed;
+   ```
 
 
 ## Classes
