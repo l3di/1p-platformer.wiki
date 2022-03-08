@@ -34,7 +34,7 @@ On peut différentier les variables qu'on utilise entre les variables moteur (cr
 permets de récupérer les interactions de l'utilisateur
 
 `Input.GetAxis("Horizontal")`<br>
-**sortie**: float<br>
+**sortie**: float entre -1 (gauche) et 1 (droite), 0 (aucune touche enfoncée)<br>
 **entée**: nom de l'axe défini dans la Input Manager
 
 
