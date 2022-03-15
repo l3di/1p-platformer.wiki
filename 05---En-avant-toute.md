@@ -1,10 +1,10 @@
 # Concepts de programmation
 ## Les conditions
-Afin de pouvoir éxécuter ou non un bout de code dans certain cas, on peut utiliser un condition.<br>
-La condition est composé:
+Afin de pouvoir éxécuter ou non un bout de code dans certain cas, on peut utiliser une déclaration conditionnelle.<br>
+La déclaration conditionnelle est composé:
 - du mot clé **if** (_si_ en anglais),<br>
-- suivi, entre parenthèses, de la condition qui doit avoir comme réponse un booléen **true/false**.
-- suivi du code impacté par la condition.
+- suivi, entre parenthèses, d'un booléen ou de la condition qui doit avoir comme réponse un booléen **true/false**.
+- suivi du code impacté par la condition, code qui ne sera exécuté que si la condition est `true`.
    - en règle général, ce code est entouré d'accolades (ce qui est obligatoire si vous avez plusieurs lignes de code<br>
 ```csharp
 if(speed.x > 0)
