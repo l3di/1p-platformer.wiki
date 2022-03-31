@@ -53,11 +53,13 @@ permet de contrôler le comportement physique d'un gameObject
 **entée**: le mask indiquant quels layers doivent être pris en compte<br>
 **sortie**: booléen true/false<br>
 
-`rigidBody2D.GetContacts(layerMask)`<br>
+`rigidBody2D.GetContacts(ContactPoint2D[] contacts)`<br>
 **entée**: le tableau avec un taille prédéfinie à remplir par la méthode.<br>
 **sortie**: `int` correspondant au nombre de points de contact<br>
-/!\ Attention, une particularité, le détails des points de contacts est présente dans le tableau transmis dans les paramètres, qui aura été remplis.<br>
-La méthode prend le tableau transmis et le remplis avec les informations disponibles.
+/!\ Attention, une particularité: le détail des points de contacts est présente dans le tableau transmis dans les paramètres, après appel à cette méthode.<br>
+La méthode prend le tableau transmis et le remplis avec les informations disponibles. 
+- Il ne remplis pas nécessairement tout le tableau si il détecte moins d'objets qu'il y a d'emplacements dans le tableau. Il ne faut donc que regarder les emplacement avec un index inférieur à la valeur de sortie de `GetContacts()`. Si 3 contacts, il faut vérifier les emplacement 0, 1 et 2.
+- Il n'indique pas nécessairement tous les objets détectés, si le nombre d'objets détectés est supérieur au nombre d'emplacements prévus dans le tableau.
 
 `ContactFilter` : Permet de filtrer les points de contact en fonction d'un layerMask ou de l'angle des normales des faces de collision<br>
 - `useLayerMask` = booléen;<br>
